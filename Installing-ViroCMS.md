@@ -1,5 +1,3 @@
-## Install ViroCMS
-
 Installing ViroCMS is very easy due to it using SQLite. The following steps are all you need;
 
 1. Create the database folder under app/db and allow read and write access to this folder.
