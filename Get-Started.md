@@ -4,3 +4,4 @@ Below are a few helpful articles to get you up and running with ViroCMS within j
 * Create your user account - WIP
 * Placing your first tags - WIP
 * Creating a blog with ViroCMS - WIP
+* Securing ViroCMS - WIP
